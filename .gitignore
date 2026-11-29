@@ -1,6 +1,8 @@
 data/
 *.npy
 *.npz
+*.pyc
+*.pdf
 
 checkpoints/
 *.pth
@@ -11,9 +13,14 @@ runs/
 wandb/
 lightning_logs/
 tensorboard/
+.venv/
+__pycache__/
 
 .vscode/
 .idea/
 .DS_Store
 
 !results/noisy_labels/*.npz
+
+
+
