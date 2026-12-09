@@ -29,11 +29,11 @@ masked one, which gives a noise-free training signal.
 
 - [x] Symmetric noise generator with saved labels and a noise mask
 - [x] Command-line script and validation on load
-- [ ] Noisy CIFAR-10 dataset wrapper with augmentation
-- [ ] PreAct ResNet-18 (returns logits and feature map)
-- [ ] Training loop with logging and checkpoints
+- [x] Noisy CIFAR-10 dataset wrapper with augmentation
+- [x] PreAct ResNet-18 (returns logits and feature map)
+- [x] Training loop with logging and checkpoints
 - [ ] Baseline (cross-entropy) and memorization curve
-- [ ] CAM, GMM, adversarial masking, noisy label regularization
+- [x] CAM, GMM, adversarial masking, noisy label regularization
 - [ ] Self-supervised masking reconstruction (decoder)
 - [ ] Experiments, ablation, results table
 
