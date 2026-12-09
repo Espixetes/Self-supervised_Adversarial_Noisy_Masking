@@ -41,10 +41,10 @@ masked one, which gives a noise-free training signal.
 
 ```bash
 python -m venv .venv
-source .venv/bin/activate        # Windows: .venv\Scripts\activate
+source .venv/bin/activate        
 pip install torch torchvision numpy
 
-# generate noisy labels (saved to results/noisy_labels/)
+# generate noisy labels 
 python main.py --tau 0.5 --seed 42
 python main.py --tau 0.8 --seed 42
 ```
